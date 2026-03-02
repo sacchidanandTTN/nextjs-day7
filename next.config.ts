@@ -22,4 +22,5 @@ const nextConfig: NextConfig = {
   reactCompiler: true,
 };
 
+
 export default withBundlerAnalyzer(nextConfig);

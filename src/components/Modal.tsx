@@ -13,8 +13,8 @@ export default function Modal({onClose}:Props){
     },[])
 
     return(
-        <div className="fixed flex items-center justify-center bg-black">
-            <div className="bg-white p-6 rounded-lg">
+        <div className="fixed flex items-center justify-center bg-black rounded-lg">
+            <div className=" p-6 ">
                 <h2 className="text-xl font-bold">
                     Dynamic Modal
                 </h2>

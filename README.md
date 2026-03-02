@@ -11,3 +11,7 @@
 ### Change the font of pages implementing next/font.
 
 ### Install bundle analyzer and review the bundle of your project.
+
+```
+ANALYZE=true npm run build -- --webpack
+```

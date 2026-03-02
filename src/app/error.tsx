@@ -1,0 +1,17 @@
+"use client"
+
+export default function Error({
+error,
+reset,
+}:{
+    error:Error;
+    reset:()=>void;
+}){
+    return(
+        <div style={{textAlign:"center"}}>
+            <h1>Something went wrong</h1>
+            <p>{error.message}</p>
+            <button onClick={()=>reset()}>Try Again</button>
+        </div>
+    )
+}

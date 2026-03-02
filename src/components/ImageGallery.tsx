@@ -1,11 +1,19 @@
-import { getImagesForceCache } from "@/lib/fetchImage";
+import { getImageNoStore, getImagesForceCache  } from "@/lib/fetchImage";
 import Image from "next/image";
 
-export default async function ImageGallery() {
-    const images = await getImagesForceCache();
+interface Props{
+    type:"force" | "no-store"
+}
+
+export default async function ImageGallery({type}:Props) {
+    const images = type === "force" ?
+    await getImagesForceCache()
+    : await getImageNoStore();
+    
     return (
         <div className="grid grid-cols-2 gap-4 mt-6">
             {
+
                 images.map((img)=>(
                     <Image
                     key={img.id}
